@@ -108,10 +108,17 @@
 ---
 
 ### 🏆 GitHub Achievements
-<p align="flex center">
-  <img src="https://streak-stats.demolab.com?user=yazid120&theme=monokai&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yazid120&layout=compact&theme=monokai" />
-</p>
+
+<table align="center">
+  <tr>
+    <td valign="top">
+      <img height="195" src="https://streak-stats.demolab.com?user=yazid120&theme=monokai&hide_border=true" />
+    </td>
+    <td valign="top">
+      <img height="195" src="https://github-readme-stats.zohan.tech/api/top-langs/?username=yazid120&layout=compact&theme=monokai&hide_border=true&langs_count=8" />
+    </td>
+  </tr>
+</table>
 
 ---
 
