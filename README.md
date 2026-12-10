@@ -122,11 +122,18 @@
 
 ---
 
-### 📊 GitHub Statistics 🏆
+### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/yazid120?style=for-the-badge" />
-  <img src="https://img.shields.io/github/stars/yazid120?style=for-the-badge" />
+  <a href="https://github.com/yazid120?tab=followers">
+    <img src="https://img.shields.io/github/followers/yazid120?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=272822&color=F92672&cacheSeconds=3600" />
+  </a>
+  <a href="https://github.com/yazid120?tab=repositories&sort=stargazers">
+    <img src="https://img.shields.io/github/stars/yazid120?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=272822&color=E6DB74&cacheSeconds=3600" />
+  </a>
+  <a href="https://github.com/yazid120?tab=repositories">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fyazid120&query=%24.public_repos&style=for-the-badge&logo=github&logoColor=white&label=Public%20Repos&labelColor=272822&color=A6E22E&cacheSeconds=3600" />
+  </a>
 </p>
 
 <!--
